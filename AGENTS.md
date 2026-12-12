@@ -11,3 +11,8 @@ Read AI_POLICY.md, CONTRIBUTING.md and the README before changing files. Follow 
 
 ## Project-specific constraints
 Preserve the no-camera requirement. Do not introduce camera capture or surveillance features.
+
+## AI governance and scope
+Follow the [AI contribution policy](AI_POLICY.md). Human authorization, review and validation are required. Stay within approved scope.
+## Build and test commands
+Node.js 20 or newer. Run `npm test`. No build script is defined. Wallet approvals must remain explicit.
